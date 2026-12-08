@@ -1,0 +1,18 @@
+{
+  "name": "dsa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "binary-search": "node src/binarySearch.ts",
+    "selection-sort": "node src/selectionSort.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check",
+    "lint:fix": "biome check --write"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "^26.6.11",
+    "typescript": "^6.0.3"
+  }
+}
